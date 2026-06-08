@@ -7,10 +7,10 @@ import Rescue from "@/components/home/RescueSection";
 export default function Home() {
   return (
     <>
+      <Aboutus />
       <Rescue />
       <Fleet />
       <Testimonials />
-      <Aboutus />
       <Cta />
     </>
   );

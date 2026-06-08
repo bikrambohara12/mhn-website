@@ -26,6 +26,7 @@ function InstagramIcon() {
     </svg>
   );
 }
+  
 function YoutubeIcon() {
   return (
     <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24">
@@ -73,7 +74,7 @@ export default function Footer() {
 
       <div className="mx-auto mb-14 flex max-w-[1100px] flex-wrap items-center justify-between gap-8 rounded-[1.25rem] border border-white/10 bg-white/5 px-8 py-10">
         <div className="flex-[1_1_260px]">
-          <p className="mb-2 text-[0.72rem] font-semibold uppercase tracking-[0.12em] text-[#f5a623]">Newsletter</p>
+          <p className="mb-2 text-[0.72rem] font-semibold lowwercase tracking-[0.12em] text-[#f5a623]">Newsletter</p>
           <h3 className="mb-1 font-serif text-[1.55rem] font-normal leading-[1.3] text-white">Flight news, route updates, seasonal pricing.</h3>
           <p className="text-[0.82rem] text-white/40">No spam. Unsubscribe at any time.</p>
         </div>
@@ -92,7 +93,7 @@ export default function Footer() {
             style={{ fontFamily: "Jost, sans-serif" }}
           >
             <span className="absolute inset-0 z-0 -translate-x-[101%] rounded-full bg-white transition-transform duration-500 [transition-timing-function:cubic-bezier(0.4,0,0.2,1)] group-hover:translate-x-0" />
-            <span className="relative z-10 group-hover:text-[#e0ac2b]">Subscribe</span>
+            <span className="relative z-10 font-manrope group-hover:text-[#e0ac2b]">Subscribe</span>
           </button>
         </div>
       </div>
@@ -107,13 +108,13 @@ export default function Footer() {
             Tours, charter, and rescue since 2009.
           </p>
           <div className="flex gap-3">
-            <a href="#" className="flex h-[34px] w-[34px] items-center justify-center rounded-full bg-white/10 text-white/70 transition hover:bg-[#f5a623] hover:text-white" aria-label="Facebook"><FacebookIcon /></a>
-            <a href="#" className="flex h-[34px] w-[34px] items-center justify-center rounded-full bg-white/10 text-white/70 transition hover:bg-[#f5a623] hover:text-white" aria-label="TikTok"><TiktokIcon /></a>
-            <a href="#" className="flex h-[34px] w-[34px] items-center justify-center rounded-full bg-white/10 text-white/70 transition hover:bg-[#f5a623] hover:text-white" aria-label="Instagram"><InstagramIcon /></a>
-            <a href="#" className="flex h-[34px] w-[34px] items-center justify-center rounded-full bg-white/10 text-white/70 transition hover:bg-[#f5a623] hover:text-white" aria-label="YouTube"><YoutubeIcon /></a>
+            <a href="https://www.facebook.com/profile.php?id=100051782577201" target="_blank" rel="noopener noreferrer"className="flex h-[34px] w-[34px] items-center justify-center rounded-full bg-white/10 text-white/70 transition hover:bg-[#f5a623] hover:text-white" aria-label="Facebook"><FacebookIcon /></a>
+            <a href="#" target="_blank" rel="noopener noreferrer" className="flex h-[34px] w-[34px] items-center justify-center rounded-full bg-white/10 text-white/70 transition hover:bg-[#f5a623] hover:text-white" aria-label="TikTok"><TiktokIcon /></a>
+            <a href="https://www.instagram.com/mountainhelicoptersnepal/" target="_blank" rel="noopener noreferrer" className="flex h-[34px] w-[34px] items-center justify-center rounded-full bg-white/10 text-white/70 transition hover:bg-[#f5a623] hover:text-white" aria-label="Instagram"><InstagramIcon /></a>
+            <a href="#" target="_blank" rel="noopener noreferrer"className="flex h-[34px] w-[34px] items-center justify-center rounded-full bg-white/10 text-white/70 transition hover:bg-[#f5a623] hover:text-white" aria-label="YouTube"><YoutubeIcon /></a>
           </div>
         </div>
-
+        
         <div>
           <p className="mb-5 text-[0.72rem] font-semibold uppercase tracking-[0.12em] text-[#f5a623]">Tours</p>
           <ul className="flex flex-col gap-2.5">
@@ -148,7 +149,7 @@ export default function Footer() {
             <br />
             P.O. Box 20320, Nepal
           </div>
-          <a href="#" className="mt-2 inline-flex items-center gap-1 text-[0.85rem] text-[#4db8cc] transition hover:text-[#f5a623]">
+          <a href="https://maps.app.goo.gl/tUSRcRCpKZbjaM1B9" target="_blank" rel="noopener noreferrer" className="mt-2 inline-flex items-center gap-1 text-[0.85rem] text-[#4db8cc] transition hover:text-[#f5a623]">
             <PinIcon /> Get Direction ›
           </a>
         </div>

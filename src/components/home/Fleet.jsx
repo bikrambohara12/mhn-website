@@ -116,16 +116,19 @@ export default function FleetSection() {
       <div className="mx-auto max-w-6xl px-5 sm:px-6">
         <div className="mb-8 grid grid-cols-1 gap-4 sm:mb-10 md:grid-cols-[1fr_auto] md:items-end md:gap-8">
           <div>
-            <p className="mb-3 text-[10px] font-semibold uppercase tracking-[0.26em] text-[#d9a320] sm:text-[11px]">
-              Our Aircraft
-            </p>
+            <div className="mb-3 flex items-center gap-4">
+              <span className="h-px w-8 bg-[#d9a320]" />
+              <p className="text-[10px] font-semibold uppercase tracking-[0.26em] text-[#d9a320] sm:text-[11px]">
+                Our Aircraft
+              </p>
+            </div>
+
             <h2 className="font-serif text-[58px] font-semibold leading-[0.92] text-[#071f3f] sm:text-[74px] lg:text-6xl">
               A fleet built
               <br />
               <span className="text-[#0b3b78]">for the extreme.</span>
             </h2>
           </div>
-
           <p className="max-w-[240px] text-[16px] leading-8 text-[#6f8297] sm:text-[16px]">
             CAAN certified · EASA compliant · HTAWS equipped · No exceptions.
           </p>

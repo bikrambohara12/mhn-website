@@ -102,7 +102,7 @@ export default function AboutUs() {
       className="grid min-h-screen grid-cols-1 font-sans md:grid-cols-2"
     >
       {/* LEFT: Our Story */}
-      <div className="flex flex-col justify-center bg-[#0f1d35] px-8 py-16 md:px-16 md:py-24 lg:px-20">
+      <div className="flex flex-col justify-center bg-[#003366] px-8 py-16 md:px-16 md:py-24 lg:px-20">
         <div
           className={`mb-8 flex items-center gap-3 transition-all duration-700 delay-100 ${
             visible ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"
@@ -155,7 +155,7 @@ export default function AboutUs() {
       </div>
 
       {/* RIGHT: Why Choose Us */}
-      <div className="flex flex-col justify-center bg-[#0d1a2d] px-8 py-16 md:px-16 md:py-24 lg:px-20">
+      <div className="flex flex-col justify-center bg-[#001A33] px-8 py-16 md:px-16 md:py-24 lg:px-20">
         <div
           className={`mb-10 flex items-center gap-3 transition-all duration-700 delay-150 ${
             visible ? "translate-y-0 opacity-100" : "translate-y-4 opacity-0"

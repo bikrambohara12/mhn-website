@@ -57,7 +57,7 @@ export default function Testimonials() {
     if (TESTIMONIALS.length <= 1) return;
     const id = setTimeout(() => {
       setActive((prev) => (prev + 1) % TESTIMONIALS.length);
-    }, 3000);
+    }, 2000);
     return () => clearTimeout(id);
   }, [active]);
 
